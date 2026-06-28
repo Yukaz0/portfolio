@@ -116,8 +116,8 @@
             <span class="stat-label">Projects Shipped</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number">3</span>
-            <span class="stat-label">Active Bots</span>
+            <span class="stat-number">40+</span>
+            <span class="stat-label">Active Repos</span>
           </div>
         </div>
       </div>
@@ -209,86 +209,130 @@
   </section>
 
   <!-- ================================
-       PROJECTS — 3 Real Projects
+       PROJECTS — 6 Repos from GitHub
   ================================ -->
   <section id="projects" class="projects section">
     <div class="container">
       <h2 class="section-title">Featured Projects</h2>
       <div class="projects-grid reveal-stagger">
 
-        <!-- Card 1 — quant-trader -->
+        <!-- Card 1 — industrial-iot-dashboard -->
         <article class="project-card reveal">
-          <div class="project-image">
-            <i class="fas fa-robot project-placeholder"></i>
-            <span class="project-status status-active">ACTIVE</span>
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(0,212,255,0.12), rgba(124,58,237,0.08));">
+            <span class="project-status status-public">🌐 PUBLIC</span>
           </div>
-          <div class="project-info">
-            <h3 class="project-title">Quant Trader</h3>
-            <p class="project-desc">
-              Multi-strategy crypto trading bot running on Binance spot &amp; futures.
-              Real-time WebSocket order books, SQLite persistence, backtesting engine,
-              dan FastAPI dashboard. Fully Dockerized.
-            </p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>CCXT</span>
-              <span>FastAPI</span>
-              <span>Docker</span>
-              <span>SQLite</span>
+          <div class="project-content">
+            <h3>industrial-iot-dashboard</h3>
+            <p>Real-time visualisasi data dari Kafka + OPC UA servers untuk industrial monitoring.</p>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">OPC UA</span>
+              <span class="tag">IIoT</span>
             </div>
-            <div class="project-links">
-              <a href="https://github.com/Yukaz0/quant-trader" target="_blank" rel="noopener noreferrer" aria-label="Source code — quant-trader"><i class="fab fa-github"></i></a>
-            </div>
+            <a href="https://github.com/Yukaz0/industrial-iot-dashboard" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
           </div>
         </article>
 
-        <!-- Card 2 — finance-tracker -->
+        <!-- Card 2 — kafka-ws-bridge -->
         <article class="project-card reveal">
-          <div class="project-image">
-            <i class="fas fa-chart-pie project-placeholder"></i>
-            <span class="project-status status-live">LIVE</span>
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(0,212,255,0.06));">
+            <span class="project-status status-public">🌐 PUBLIC</span>
           </div>
-          <div class="project-info">
-            <h3 class="project-title">Finance Tracker</h3>
-            <p class="project-desc">
-              Aplikasi web pelacak keuangan pribadi. Catat pemasukan &amp; pengeluaran,
-              visualisasi kategori dengan chart interaktif, dan budget bulanan.
-              Deployed di neu-keuangan.my.id.
-            </p>
-            <div class="project-tech">
-              <span>React</span>
-              <span>Chart.js</span>
-              <span>Node.js</span>
-              <span>PostgreSQL</span>
+          <div class="project-content">
+            <h3>kafka-ws-bridge</h3>
+            <p>Mikroservice FastAPI + Confluent Kafka, handle jutaan messages/detik via WebSocket.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">WebSocket</span>
             </div>
-            <div class="project-links">
-              <a href="https://neu-keuangan.my.id" target="_blank" rel="noopener noreferrer" aria-label="Live demo — neu-keuangan.my.id"><i class="fas fa-external-link-alt"></i></a>
-            </div>
+            <a href="https://github.com/Yukaz0/kafka-ws-bridge" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
           </div>
         </article>
 
-        <!-- Card 3 — hermes multi-profile -->
+        <!-- Card 3 — digital-gateway-notifier -->
         <article class="project-card reveal">
-          <div class="project-image">
-            <i class="fas fa-robot project-placeholder"></i>
-            <span class="project-status status-active">ACTIVE</span>
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(0,212,255,0.06));">
+            <span class="project-status status-public">🌐 PUBLIC</span>
           </div>
-          <div class="project-info">
-            <h3 class="project-title">Hermes Multi-Profile</h3>
-            <p class="project-desc">
-              Setup multi-profile AI agent menggunakan Hermes Agent (Nous Research).
-              Profile terpisah untuk architect, coder, reviewer, dan QA — masing-masing
-              dengan skill, memory, dan toolset yang diisolasi. Full orchestrated pipeline.
-            </p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Hermes</span>
-              <span>LLM</span>
-              <span>Linux</span>
+          <div class="project-content">
+            <h3>digital-gateway-notifier</h3>
+            <p>Gateway notifikasi terpadu untuk WhatsApp + Telegram dalam satu API.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">WhatsApp API</span>
+              <span class="tag">Telegram Bot</span>
+              <span class="tag">Gateway</span>
             </div>
-            <div class="project-links">
-              <a href="https://github.com/Yukaz0" target="_blank" rel="noopener noreferrer" aria-label="GitHub — Yukaz0"><i class="fab fa-github"></i></a>
+            <a href="https://github.com/Yukaz0/digital-gateway-notifier" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4 — quant-trader (PRIVATE) -->
+        <article class="project-card reveal">
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(249,115,22,0.12), rgba(234,179,8,0.06));">
+            <span class="project-status status-private">🔒 PRIVATE</span>
+          </div>
+          <div class="project-content">
+            <h3>quant-trader</h3>
+            <p>Trading bot Binance dengan SQLite + FastAPI + Docker, multi-strategy backtesting.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Binance API</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
             </div>
+            <a href="https://github.com/Yukaz0/quant-trader" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 5 — itemhub-id (PRIVATE) -->
+        <article class="project-card reveal">
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(236,72,153,0.12), rgba(124,58,237,0.08));">
+            <span class="project-status status-private">🔒 PRIVATE</span>
+          </div>
+          <div class="project-content">
+            <h3>itemhub-id</h3>
+            <p>Marketplace item game aman dengan escrow platform, built with Next.js.</p>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Marketplace</span>
+              <span class="tag">Escrow</span>
+              <span class="tag">Next.js</span>
+            </div>
+            <a href="https://github.com/Yukaz0/itemhub-id" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 6 — DNP3-Library-go (PRIVATE) -->
+        <article class="project-card reveal">
+          <div class="project-image" style="background: linear-gradient(135deg, rgba(20,184,166,0.12), rgba(0,212,255,0.06));">
+            <span class="project-status status-private">🔒 PRIVATE</span>
+          </div>
+          <div class="project-content">
+            <h3>DNP3-Library-go</h3>
+            <p>Implementasi protokol DNP3 untuk industrial automation dan SCADA systems.</p>
+            <div class="project-tags">
+              <span class="tag">Go</span>
+              <span class="tag">DNP3</span>
+              <span class="tag">SCADA</span>
+              <span class="tag">Industrial Protocol</span>
+            </div>
+            <a href="https://github.com/Yukaz0/DNP3-Library-go" class="project-link" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
           </div>
         </article>
 

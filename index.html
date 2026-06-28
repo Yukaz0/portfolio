@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Ikbal — Senior Technical Architect, Industrial Automation Engineer &amp; Crypto Quant Trader">
+  <meta name="author" content="Muhammad Jafar Ikbal">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Muhammad Jafar Ikbal — Senior Technical Architect">
+  <meta property="og:description" content="Portfolio — Industrial Automation, Python Development, Crypto Quant Trading">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/Yukaz0">
+  <meta property="og:url" content="https://yukaz0.github.io">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Muhammad Jafar Ikbal — Portfolio</title>
+</head>
+<body>
+
+  <!-- ================================
+       NAVBAR — Sticky + Hamburger
+  ================================ -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Ikbal.</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ================================
+       HERO — Fullscreen
+  ================================ -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <p class="hero-greeting">Hi, my name is</p>
+      <h1 class="hero-name">Muhammad Jafar Ikbal.</h1>
+      <h2 class="hero-tagline">
+        <span id="typing-text"></span><span class="cursor">&nbsp;</span>
+      </h2>
+      <p class="hero-desc">
+        Saya membangun sistem yang bekerja — dari trading bot real-time hingga
+        production API dan infrastruktur automation. Berbasis di Indonesia,
+        fokus pada Python, crypto quant, dan industrial automation.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================
+       ABOUT
+  ================================ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-avatar" aria-hidden="true">MI</div>
+        <div class="about-text">
+          <p>
+            Saya Muhammad Jafar Ikbal — developer yang bekerja di perpotongan
+            industrial automation, full-stack engineering, dan crypto quantitative
+            trading. Berbasis di Indonesia, saya membangun sistem yang reliable,
+            scalable, dan siap production.
+          </p>
+          <p>
+            Backend stack utama saya adalah Python dengan FastAPI, SQLite/PostgreSQL,
+            dan Docker untuk deployment. Di sisi crypto, saya mengembangkan trading
+            bot multi-strategy di Binance menggunakan CCXT, WebSocket feed, dan
+            backtesting engine yang rigorous. Saya juga nyaman di frontend dengan
+            React dan Tailwind CSS ketika project membutuhkannya.
+          </p>
+          <p>
+            Saya percaya teknologi yang boring itu menang di production — kode yang
+            simpel, teruji, dan termonitor. Di luar kode, saya eksplorasi strategi
+            trading, data pipeline low-latency, dan kadang nulis di blog.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Years Coding</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Active Bots</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================
+       SKILLS — 6 Categories
+  ================================ -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-grid reveal-stagger">
+
+        <!-- 1. Languages -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3 class="skill-category">Languages</h3>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>JavaScript / TypeScript</li>
+            <li>SQL</li>
+            <li>Bash</li>
+          </ul>
+        </div>
+
+        <!-- 2. Backend -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-server"></i></div>
+          <h3 class="skill-category">Backend</h3>
+          <ul class="skill-list">
+            <li>FastAPI</li>
+            <li>Node.js / Express</li>
+            <li>REST &amp; WebSocket APIs</li>
+            <li>PostgreSQL &amp; SQLite</li>
+          </ul>
+        </div>
+
+        <!-- 3. Frontend -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-palette"></i></div>
+          <h3 class="skill-category">Frontend</h3>
+          <ul class="skill-list">
+            <li>HTML5 / CSS3</li>
+            <li>React</li>
+            <li>Tailwind CSS</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <!-- 4. DevOps -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+          <h3 class="skill-category">DevOps</h3>
+          <ul class="skill-list">
+            <li>Docker &amp; Compose</li>
+            <li>Linux Administration</li>
+            <li>Git &amp; GitHub Actions</li>
+            <li>CI/CD Pipelines</li>
+          </ul>
+        </div>
+
+        <!-- 5. Crypto / Quant -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+          <h3 class="skill-category">Crypto &amp; Quant</h3>
+          <ul class="skill-list">
+            <li>Binance / CCXT</li>
+            <li>Backtesting Engines</li>
+            <li>WebSocket Feeds</li>
+            <li>Risk Management</li>
+          </ul>
+        </div>
+
+        <!-- 6. Tools -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-tools"></i></div>
+          <h3 class="skill-category">Tools</h3>
+          <ul class="skill-list">
+            <li>VS Code / Neovim</li>
+            <li>Postman / Insomnia</li>
+            <li>Figma</li>
+            <li>Notion / Obsidian</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================
+       PROJECTS — 3 Real Projects
+  ================================ -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid reveal-stagger">
+
+        <!-- Card 1 — quant-trader -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <i class="fas fa-robot project-placeholder"></i>
+            <span class="project-status status-active">ACTIVE</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Quant Trader</h3>
+            <p class="project-desc">
+              Multi-strategy crypto trading bot running on Binance spot &amp; futures.
+              Real-time WebSocket order books, SQLite persistence, backtesting engine,
+              dan FastAPI dashboard. Fully Dockerized.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>CCXT</span>
+              <span>FastAPI</span>
+              <span>Docker</span>
+              <span>SQLite</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Yukaz0/quant-trader" target="_blank" rel="noopener noreferrer" aria-label="Source code — quant-trader"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 — finance-tracker -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <i class="fas fa-chart-pie project-placeholder"></i>
+            <span class="project-status status-live">LIVE</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Finance Tracker</h3>
+            <p class="project-desc">
+              Aplikasi web pelacak keuangan pribadi. Catat pemasukan &amp; pengeluaran,
+              visualisasi kategori dengan chart interaktif, dan budget bulanan.
+              Deployed di neu-keuangan.my.id.
+            </p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Chart.js</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://neu-keuangan.my.id" target="_blank" rel="noopener noreferrer" aria-label="Live demo — neu-keuangan.my.id"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 — hermes multi-profile -->
+        <article class="project-card reveal">
+          <div class="project-image">
+            <i class="fas fa-robot project-placeholder"></i>
+            <span class="project-status status-active">ACTIVE</span>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Hermes Multi-Profile</h3>
+            <p class="project-desc">
+              Setup multi-profile AI agent menggunakan Hermes Agent (Nous Research).
+              Profile terpisah untuk architect, coder, reviewer, dan QA — masing-masing
+              dengan skill, memory, dan toolset yang diisolasi. Full orchestrated pipeline.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Hermes</span>
+              <span>LLM</span>
+              <span>Linux</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Yukaz0" target="_blank" rel="noopener noreferrer" aria-label="GitHub — Yukaz0"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================
+       CONTACT — Form + Social
+  ================================ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-intro">
+        Punya project, pertanyaan, atau sekedar say hi? Kirim pesan — saya biasanya
+        reply dalam 24 jam.
+      </p>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <form class="contact-form" action="#" method="POST" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+
+        <!-- Social / Elsewhere -->
+        <div class="contact-elsewhere">
+          <h3>Find me elsewhere</h3>
+          <ul class="social-links">
+            <li><a href="https://github.com/Yukaz0" target="_blank" rel="noopener noreferrer" aria-label="GitHub — Yukaz0"><i class="fab fa-github"></i> GitHub</a></li>
+            <li><a href="https://linkedin.com/in/ikbal" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://twitter.com/ikbal" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><i class="fab fa-twitter"></i> Twitter</a></li>
+            <li><a href="https://t.me/ikbal" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i> Telegram</a></li>
+          </ul>
+          <div class="contact-email">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:hello@ikbal.dev">hello@ikbal.dev</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ================================
+       FOOTER
+  ================================ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; 2026 Muhammad Jafar Ikbal. Built with <i class="fas fa-heart"></i> from scratch.</p>
+      <p class="footer-tagline">Semantic HTML &bull; No frameworks &bull; Just structure.</p>
+    </div>
+  </footer>
+
+  <!-- ================================
+       BACK TO TOP
+  ================================ -->
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+
+</body>
+</html>
